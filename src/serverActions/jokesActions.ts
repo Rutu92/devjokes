@@ -52,3 +52,4 @@ export const addJoke = createServerFn({ method: "POST" })
       throw new Error("Failed to add joke");
     }
   });
+
